@@ -13,7 +13,9 @@ Marketing. Branding. Content. Freshly brewed for lifestyle labels.
 | `projekte.html` | Projekte CODELLO, FAVVITY, JoPiRo, Branding (statisches HTML, DE/EN, Bilder in `assets/projekte/`) |
 | `ueber-mich.html` | Über Jenny, Arbeitsweise, interior coffee |
 | `kontakt.html` | E-Mail und Social-Kanäle |
-| `markenblick-fragebogen/` | Fragebogen zum Markenblick Check (Tally eingebettet, nicht in Suchmaschinen) |
+| `markenblick-check-fragebogen/` | Fragebogen zum Markenblick Check (Tally 1A1LVg eingebettet, nicht in Suchmaschinen). Stripe leitet nach der Zahlung hierher, `?session_id=` wird an Tally durchgereicht |
+| `markenblick-session-fragebogen/` | Fragebogen zur Markenblick Session (Tally 6D7d2o eingebettet, nicht in Suchmaschinen), gleicher Aufbau, `?session_id=` wird durchgereicht |
+| `markenblick-fragebogen/` | Alte Adresse des Check-Fragebogens, leitet samt `session_id` auf `markenblick-check-fragebogen/` weiter. Nicht löschen, solange alte Links im Umlauf sind |
 | `landingpage-briefing/` | Briefing-Fragebogen für Landingpage-Kunden, nicht in Suchmaschinen. Absenden geht an den Make-Workflow „ic \| Landingpage-Briefing → Google Doc + Mail“, der ein Google Doc im Drive-Ordner „Kunden-Briefings“ anlegt und hello@ benachrichtigt |
 | `impressum.html` | Impressum (DE/EN) |
 | `datenschutz.html` | Datenschutzerklärung (DE/EN) |
