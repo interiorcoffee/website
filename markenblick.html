@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>markenblick | KI-Art-Direktion &amp; Markenanalyse | interior coffee</title>
+<title>markenblick | KI-Art-Direktion, Markenanalyse &amp; Beratung | interior coffee</title>
 
-<meta name="description" content="Deine eigene KI-Art-Direktion mit markenblick studio für 79 € oder eine individuelle Analyse deiner Website und deines Instagram-Auftritts mit markenblick check für 290 €.">
+<meta name="description" content="Markenblick hilft dir, deine Marke aus einer neuen Perspektive zu sehen: markenblick studio (KI-Art-Direktion, 79 €), markenblick check (individuelle Analyse, 290 €) oder markenblick session (strategische Beratung live, 390 €).">
 
 <link rel="canonical" href="https://www.interior-coffee.com/markenblick.html">
 
@@ -13,8 +13,8 @@
 <meta property="og:site_name" content="interior coffee">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://www.interior-coffee.com/markenblick.html">
-<meta property="og:title" content="markenblick | KI-Art-Direktion &amp; Markenanalyse | interior coffee">
-<meta property="og:description" content="Deine eigene KI-Art-Direktion oder eine professionelle Markenanalyse. markenblick studio für 79 €, markenblick check für 290 €.">
+<meta property="og:title" content="markenblick | KI-Art-Direktion, Markenanalyse &amp; Beratung | interior coffee">
+<meta property="og:description" content="Deine eigene KI-Art-Direktion, eine individuelle Markenanalyse oder strategische Beratung live. markenblick studio 79 €, markenblick check 290 €, markenblick session 390 €.">
 <meta property="og:image" content="https://www.interior-coffee.com/assets/markenblick-studio-sofa.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -57,6 +57,23 @@
   .nav .links { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 30px); flex-wrap: wrap; }
   .nav .links a { font-size: 14px; font-weight: 500; letter-spacing: 0.02em; text-transform: lowercase; color: var(--ic-ink-50); padding-bottom: 2px; border-bottom: 1px solid transparent; }
   .nav .links a[aria-current="page"] { color: var(--ic-off-black); border-bottom-color: var(--ic-off-black); }
+
+  .nav .menu-btn { display: none; }
+  @media (max-width: 860px) {
+    .nav nav { flex-wrap: nowrap; padding-top: 14px; padding-bottom: 14px; }
+    .nav .menu-btn { display: inline-flex; align-items: center; gap: 10px; background: none; border: 0; padding: 8px 0; cursor: pointer; font: 500 13px/1 var(--font-sans); letter-spacing: 0.06em; text-transform: lowercase; color: var(--ic-off-black); }
+    .nav .menu-btn .bars { position: relative; width: 22px; height: 12px; }
+    .nav .menu-btn .bars::before, .nav .menu-btn .bars::after { content: ""; position: absolute; left: 0; right: 0; height: 1.5px; background: currentColor; transition: transform .25s ease, top .25s ease; }
+    .nav .menu-btn .bars::before { top: 0; }
+    .nav .menu-btn .bars::after { top: 10px; }
+    .nav.open .menu-btn .bars::before { top: 5px; transform: rotate(45deg); }
+    .nav.open .menu-btn .bars::after { top: 5px; transform: rotate(-45deg); }
+    .nav .links { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; align-items: flex-start; gap: 0; padding: 8px var(--pad) 28px; background: var(--ic-linen); border-bottom: 1px solid var(--ic-ink-12); }
+    .nav.open .links { display: flex; }
+    .nav .links a { font-size: 18px; width: 100%; padding: 14px 0; border-bottom: 1px solid var(--ic-ink-12); color: var(--ic-off-black); }
+    .nav .links a[aria-current="page"] { border-bottom-color: var(--ic-ink-12); text-decoration: underline; text-underline-offset: 6px; }
+    .nav .links a.ic-head-cta, html.ic-cta .nav .links a.ic-head-cta { display: inline-block; width: auto; margin: 22px 0 0 0; padding: 14px 22px; border: 0; background: var(--ic-off-black); color: var(--ic-linen); font-size: 14px; max-width: none; opacity: 1; transform: none; pointer-events: auto; overflow: visible; white-space: nowrap; }
+  }
 
   /* Einstieg */
   .hero { padding-top: clamp(56px, 8vw, 96px); padding-bottom: clamp(40px, 5vw, 56px); display: flex; flex-direction: column; gap: 20px; }
@@ -130,7 +147,7 @@
   details > summary { list-style: none; cursor: pointer; }
   details > summary::-webkit-details-marker { display: none; }
   .plus { flex-shrink: 0; transition: transform 240ms cubic-bezier(0.22,0.61,0.36,1); }
-  details[open] .plus { transform: rotate(45deg); }
+  details[open] > summary .plus { transform: rotate(45deg); }
 
   /* Footer */
   footer { background: var(--ic-off-black); color: var(--ic-linen); padding: 96px var(--pad) 40px; }
@@ -149,6 +166,233 @@
   footer .bottom a { color: var(--ic-paper-70); }
 
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .plus { transition: none; } }
+
+  .pv-img { width: 100%; aspect-ratio: 16 / 10; background: var(--ic-linen-soft); display: flex; align-items: center; justify-content: center; color: var(--ic-ink-50); font-size: 14px; border-bottom: 1px solid var(--ic-ink-12); }
+  .pv-help { margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px,100%),1fr)); gap: 12px 24px; font-size: 15px; line-height: 1.5; }
+  .pv-help strong { font-weight: 500; color: var(--ic-off-black); }
+
+  /* Vorschau Variante 2: Check und Session in einer Karte */
+  .duo .body > .eyebrow { margin-bottom: -10px; }
+  .switch { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: var(--radius-md); background: var(--ic-linen-soft); border: 1px solid var(--ic-ink-12); }
+  .switch input { position: absolute; opacity: 0; pointer-events: none; }
+  .switch label { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: calc(var(--radius-md) - 2px); font-size: 15px; font-weight: 500; text-transform: lowercase; color: var(--ic-ink-70); cursor: pointer; text-align: center; padding: 6px 10px; }
+  .switch input:checked + label { background: var(--ic-off-black); color: var(--ic-linen); }
+  .switch input:focus-visible + label { outline: 2px solid var(--ic-coffee); outline-offset: 2px; }
+  .duo .img-session { display: none; }
+  .duo:has(#fmt-session:checked) .img-session { display: block; }
+  .duo:has(#fmt-session:checked) .img-check { display: none; }
+  .panel { display: none; flex-direction: column; gap: 22px; flex-grow: 1; }
+  .duo:has(#fmt-check:checked) #p-check, .duo:has(#fmt-session:checked) #p-session { display: flex; }
+  .faq .group > summary { font-family: var(--font-display); font-weight: 700; font-size: clamp(20px, 2.4vw, 24px); text-transform: lowercase; padding: 22px 0; }
+  .faq .group > .qs { padding: 0 0 12px 0; }
+  .faq .group .qs details:first-child { border-top: 1px solid var(--ic-ink-12); }
+  .faq .group .qs summary { font-size: 15px; padding: 16px 0; }
+  .products-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: clamp(24px, 3vw, 36px); padding-top: 24px; border-top: 1px solid var(--ic-ink-12); }
+  .products-head h2 { font-size: clamp(34px, 4.6vw, 52px); line-height: 1.05; }
+  .products-head p { max-width: 620px; font-size: 17px; line-height: 1.55; }
+  .hero p strong { font-weight: 500; color: var(--ic-off-black); }
+
+  /* Vorschau Variante 3: Produkte als große Bild-Text-Blöcke */
+  .feature-band { padding: clamp(40px, 6vw, 88px) 0; }
+  .feature { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; scroll-margin-top: 90px; }
+  .feature.flip .media { order: 2; }
+  .feature .media { position: relative; }
+  .feature .media img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius-xl); box-shadow: var(--shadow-media); display: block; }
+  .feature .content { display: flex; flex-direction: column; gap: 20px; max-width: 560px; }
+  .feature h2 { font-size: clamp(56px, 8vw, 104px); line-height: 0.95; margin-top: -4px; }
+  .feature .promise { font-size: clamp(19px, 1.8vw, 22px); font-weight: 500; line-height: 1.35; color: var(--ic-coffee); margin-top: -6px; }
+  .feature .summary { font-size: 16px; line-height: 1.6; color: var(--ic-ink-70); max-width: 50ch; }
+  .feature .ticks { gap: 10px; }
+  .steps { list-style: none; margin: 4px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); position: relative; }
+  .steps::before { content: ""; position: absolute; top: 5px; left: 6px; right: 33%; height: 1px; background: var(--ic-ink-30); }
+  .steps li { position: relative; display: flex; flex-direction: column; gap: 10px; font-size: 13px; font-weight: 500; text-transform: lowercase; color: var(--ic-ink-70); padding-right: 8px; }
+  .steps .dot { width: 11px; height: 11px; border-radius: 50%; background: var(--ic-linen); border: 1.5px solid var(--ic-coffee); position: relative; z-index: 1; }
+  .steps li:last-child .dot { background: var(--ic-coffee); }
+  .buyrow { display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; flex-wrap: wrap; padding-top: 22px; margin-top: 4px; border-top: 1px solid var(--ic-ink-12); }
+  .buyrow .btn { min-width: 200px; }
+  .fine { display: flex; flex-direction: column; gap: 4px; }
+  .fine p { font-size: 13px; line-height: 1.5; color: var(--ic-ink-50); }
+  .fine a { color: var(--ic-coffee); text-decoration: underline; text-underline-offset: 3px; }
+  .feature .more { border-bottom: 0; }
+  .credit-line { margin-top: clamp(32px, 4vw, 56px); padding: 22px 26px; border-radius: var(--radius-lg); background: var(--ic-white); border: 1px solid var(--ic-ink-12); font-size: 15px; line-height: 1.55; }
+  .credit-line strong { font-weight: 500; color: var(--ic-off-black); }
+  .feature.duo .media .img-session { display: none; }
+  .feature.duo:has(#fmt-session:checked) .media .img-session { display: block; }
+  .feature.duo:has(#fmt-session:checked) .media .img-check { display: none; }
+  @media (max-width: 860px) { .feature { grid-template-columns: minmax(0, 1fr); } .feature.flip .media { order: 0; } .feature .media img { aspect-ratio: 4 / 3; } .feature .content { max-width: none; } }
+  .feature-band.tint { background: var(--ic-linen-soft); }
+
+  /* Vorschau Variante 4: vollflächige Abschnitte */
+  .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: min(94vh, 920px); scroll-margin-top: 70px; }
+  .split .media { position: relative; min-height: 420px; overflow: hidden; }
+  .split .media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .split.flip .media { order: 2; }
+  .split .content { display: flex; flex-direction: column; justify-content: center; gap: 20px; padding: clamp(56px, 7vw, 120px) clamp(24px, 6vw, 104px); max-width: 700px; }
+  .split.flip .content { margin-left: auto; }
+  .split h2 { font-size: clamp(60px, 8.5vw, 120px); line-height: 0.92; }
+  .split .promise { font-size: clamp(19px, 1.8vw, 23px); font-weight: 500; line-height: 1.35; color: var(--ic-coffee); margin-top: -6px; }
+  .split .summary { font-size: 16px; line-height: 1.6; color: var(--ic-ink-70); max-width: 52ch; }
+  .split .ticks { gap: 10px; }
+  .split .more { border-bottom: 0; }
+  .on-white { background: var(--ic-white); }
+  .compare.compare-light { background: var(--ic-white); padding: 0 0 clamp(72px, 9vw, 112px); }
+  .compare-light .wrap { gap: 24px; padding-top: clamp(56px, 7vw, 88px); }
+  .compare-light .eyebrow { display: inline-block; color: var(--ic-coffee); margin-bottom: 10px; }
+  .compare-light h2 { font-size: clamp(24px, 3vw, 32px); color: var(--ic-off-black); }
+  .compare-light .task { color: var(--ic-ink-50); }
+  .compare-light .task span { color: var(--ic-off-black); }
+  .compare-light figure { padding: clamp(20px, 2.6vw, 28px); }
+  .compare-light figure.before { border: 1px solid var(--ic-ink-12); }
+  .compare-light figure.before .eyebrow { color: var(--ic-ink-50); }
+  .compare-light figure.after { background: var(--ic-linen); }
+  .compare-light blockquote { font-size: 16px; color: var(--ic-ink-50); }
+  .compare-light .note { color: var(--ic-ink-50); }
+  .compare-light .ex { border: 1px solid var(--ic-ink-12); border-radius: var(--radius-lg); background: var(--ic-white); }
+  .compare-light .ex > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 6px 16px; padding: 22px clamp(20px, 2.6vw, 28px); }
+  .compare-light .ex > summary::-webkit-details-marker { display: none; }
+  .compare-light .ex-tag { grid-row: span 2; align-self: center; font-size: 11px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ic-linen); background: var(--ic-coffee); padding: 6px 10px; border-radius: 999px; }
+  .compare-light .ex-title { font-family: var(--font-display); font-weight: 700; text-transform: lowercase; font-size: clamp(22px, 2.6vw, 28px); line-height: 1.1; color: var(--ic-off-black); }
+  .compare-light .ex-sub { grid-column: 2; font-size: 15px; color: var(--ic-ink-70); }
+  .compare-light .ex .plus { grid-column: 3; grid-row: 1 / span 2; position: relative; width: 16px; height: 16px; }
+  .compare-light .ex .plus::before, .compare-light .ex .plus::after { content: ""; position: absolute; left: 0; right: 0; top: 7px; height: 1.5px; background: var(--ic-off-black); transition: transform .25s ease; }
+  .compare-light .ex .plus::after { transform: rotate(90deg); }
+  .compare-light .ex[open] > summary .plus { transform: none; }
+  .compare-light .ex[open] .plus::after { transform: rotate(0deg); }
+  .compare-light .ex-body { display: flex; flex-direction: column; gap: 20px; padding: 8px clamp(20px, 2.6vw, 28px) clamp(24px, 3vw, 32px); border-top: 1px solid var(--ic-ink-12); padding-top: 28px; }
+  @media (max-width: 560px) { .compare-light .ex > summary { grid-template-columns: 1fr auto; } .compare-light .ex-tag { grid-row: auto; justify-self: start; } .compare-light .ex-title, .compare-light .ex-sub { grid-column: 1; } .compare-light .ex .plus { grid-column: 2; grid-row: 1 / span 3; } }
+  .on-linen { background: var(--ic-linen); }
+  .on-coffee { background: var(--ic-coffee); }
+  .dark, .dark h2 { color: var(--ic-linen); }
+  .dark .eyebrow { color: var(--ic-paper-50); }
+  .dark .promise { color: var(--ic-linen); }
+  .dark .summary, .dark .ticks li, .dark .more .inner p { color: var(--ic-paper-70); }
+  .dark .ticks svg { stroke: var(--ic-linen); }
+  .dark .steps::before { background: var(--ic-paper-50); }
+  .dark .steps li { color: var(--ic-paper-70); }
+  .dark .steps .dot { background: var(--ic-coffee); border-color: var(--ic-linen); }
+  .dark .steps li:last-child .dot { background: var(--ic-linen); }
+  .dark .buyrow, .dark .more { border-color: var(--ic-paper-14); }
+  .dark .price strong { color: var(--ic-linen); }
+  .dark .price span, .dark .fine p { color: var(--ic-paper-50); }
+  .dark .btn { background: var(--ic-linen); color: var(--ic-off-black); }
+  .dark .more summary, .dark .more summary span { color: var(--ic-linen); }
+  .credit-band { background: #4E4E3D; color: var(--ic-linen); padding: clamp(28px, 4vw, 44px) 0; }
+  .credit-band p { max-width: 860px; font-size: 17px; line-height: 1.55; color: var(--ic-paper-70); }
+  .credit-band strong { font-family: var(--font-display); font-weight: 700; font-size: clamp(22px, 2.4vw, 28px); text-transform: lowercase; color: var(--ic-linen); display: block; margin-bottom: 6px; }
+  .compare { padding: clamp(80px, 10vw, 140px) 0; }
+  @media (max-width: 860px) { .split { grid-template-columns: minmax(0, 1fr); min-height: 0; } .split.flip .media { order: 0; } .split .media { min-height: 0; aspect-ratio: 4 / 3; } .split .content { max-width: none; margin: 0; } }
+
+  /* Vorschau Variante 5: Feinschliff */
+  .split h2 { font-size: clamp(32px, 3.8vw, 44px); line-height: 1.05; }
+  .split .promise { margin-top: -10px; }
+  .steps::before { left: 16.66%; right: 16.66%; }
+  .steps li { align-items: center; text-align: center; padding: 0 6px; }
+  .buyrow { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 14px; }
+  .buyrow .price { align-items: baseline; }
+  .buyrow .price strong { font-size: clamp(34px, 3.4vw, 40px); }
+  .buyrow .btn { width: 100%; max-width: 440px; min-width: 0; }
+  .dark .buyrow .btn { background: var(--ic-off-black); color: var(--ic-linen); }
+  .hero2 .lead-q { font-size: 19px; font-weight: 500; color: var(--ic-off-black); margin-bottom: -6px; }
+  .band-white { background: var(--ic-white); }
+  .fit { padding-top: clamp(64px, 8vw, 104px); padding-bottom: clamp(64px, 8vw, 104px); }
+  .fit h2 { font-size: clamp(30px, 4vw, 44px); line-height: 1.08; text-align: center; margin-bottom: clamp(32px, 4vw, 52px); }
+  .fit-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); }
+  .fit-grid > div { border-top: 1px solid var(--ic-ink-12); padding-top: 22px; display: flex; flex-direction: column; gap: 10px; }
+  .fit-grid h3 { font-family: var(--font-display); font-weight: 700; font-size: clamp(22px, 2.4vw, 28px); text-transform: lowercase; color: var(--ic-off-black); margin: 0; }
+  .fit-grid p { font-size: 16px; line-height: 1.6; color: var(--ic-ink-70); margin: 0; }
+  .fit-grid a { font-size: 14px; font-weight: 500; color: var(--ic-off-black); text-decoration: underline; text-underline-offset: 4px; margin-top: 4px; }
+  .next-band { background: #4E4E3D; }
+  .next { padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px); text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+  .next h2 { font-size: clamp(28px, 3.6vw, 40px); line-height: 1.1; color: var(--ic-linen); }
+  .next p { max-width: 640px; font-size: 16px; line-height: 1.6; color: var(--ic-paper-70); margin: 0; }
+  .next .btn-outline { align-self: center; border-color: var(--ic-linen); color: var(--ic-linen); margin-top: 8px; }
+  .band.credit-sep { background: var(--ic-linen); padding: clamp(48px, 6vw, 80px) 0; text-align: center; }
+  .credit-sep p { max-width: 640px; margin: 0 auto; font-size: 16px; line-height: 1.6; color: var(--ic-ink-70); }
+  .credit-sep strong { display: block; font-family: var(--font-display); font-weight: 700; font-size: clamp(22px, 2.4vw, 28px); text-transform: lowercase; color: var(--ic-off-black); margin-bottom: 8px; }
+  .credit-in { margin-top: 8px; padding: 18px 20px; border: 1px solid var(--ic-paper-14); border-radius: var(--radius-md); }
+  .credit-in p { font-size: 14px; line-height: 1.55; color: var(--ic-paper-70); }
+  .credit-in strong { font-weight: 500; color: var(--ic-linen); }
+  .band { padding: 0; }
+  .band-olive { background: #4E4E3D; }
+  .band-black { background: var(--ic-off-black); }
+  .band-white { background: var(--ic-white); }
+  .band-white .faq { padding-top: clamp(64px, 8vw, 104px); }
+  .band-linen { background: var(--ic-linen); }
+  .band-linen .faq { padding-top: clamp(64px, 8vw, 104px); }
+  .dark-band h2 { color: var(--ic-linen); }
+  .dark-band p { color: var(--ic-paper-70); }
+  .dark-band .eyebrow { color: var(--ic-paper-50); }
+  .dark-band .btn-outline { border-color: var(--ic-linen); color: var(--ic-linen); }
+
+  /* Vorschau Variante 6: Einstieg mit Angebotsübersicht */
+  .vplay { position: absolute; left: 50%; bottom: clamp(24px, 4vw, 48px); transform: translateX(-50%); display: flex; align-items: center; gap: 14px; padding: 10px 22px 10px 10px; border: 0; border-radius: 999px; background: rgba(236,235,227,0.94); color: var(--ic-off-black); cursor: pointer; box-shadow: var(--shadow-md); white-space: nowrap; }
+  .vplay .pi { width: 48px; height: 48px; border-radius: 50%; background: var(--ic-off-black); color: var(--ic-linen); display: grid; place-items: center; padding-left: 3px; }
+  .vplay .vt { display: flex; flex-direction: column; text-align: left; }
+  .vplay b { font-family: var(--font-display); font-weight: 700; font-size: 20px; text-transform: lowercase; line-height: 1.1; }
+  .vplay .vt span { font-family: var(--font-sans); font-size: 13px; color: var(--ic-ink-70); }
+  .hero4 { position: relative; overflow: hidden; background: var(--ic-off-black); }
+  .hero4 .hbg { position: absolute; inset: 0; }
+  .hero4 { background: var(--ic-linen); }
+  .hero4 .hbg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%; }
+  .hero4 .hbg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(236,235,227,0.9) 0%, rgba(236,235,227,0.55) 38%, rgba(236,235,227,0) 58%); }
+  .hero4 .hb-portrait { display: none; }
+  .hero4.v-portrait .hb-portrait { display: block; left: -6%; width: 140%; max-width: none; height: 100%; object-fit: cover; object-position: 50% 20%; filter: grayscale(1); }
+  .hero4.v-portrait { background: #b9b9b6; }
+  .hero4.v-portrait .hbg::after { background: linear-gradient(90deg, rgba(28,28,28,0.85) 0%, rgba(28,28,28,0.6) 38%, rgba(28,28,28,0) 62%); }
+  .hero4.v-portrait h1, .hero4.v-portrait .lead-q { color: var(--ic-linen); }
+  .hero4.v-portrait .htext .eyebrow { color: var(--ic-paper-70); }
+  .hero4 .hgrid { grid-template-columns: minmax(0, 600px) minmax(0, 1fr); align-content: center; }
+  .hero4 .hgrid > .menu { grid-column: 1; max-width: 520px; }
+  .hero4 .htext { grid-column: 1; }
+
+  .hero4 h1 { color: var(--ic-off-black); }
+  .hero4 .lead-q { color: var(--ic-ink-70); }
+  .hero4 .hgrid { position: relative; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(32px, 5vw, 80px); align-items: center; min-height: min(720px, calc(100vh - 120px)); padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px); }
+  .hero4 .htext { display: flex; flex-direction: column; gap: 16px; }
+  .hero4 h1 { font-size: clamp(38px, 5vw, 64px); line-height: 1.04; text-wrap: balance; }
+  .hero4 .lead-q { font-size: 19px; margin: 0; }
+  @media (max-width: 860px) { .hero4 .hgrid { grid-template-columns: minmax(0, 1fr); min-height: 0; } .hero4 .hbg::after { background: linear-gradient(180deg, rgba(236,235,227,0.85) 0%, rgba(236,235,227,0.55) 100%); } .hero4.v-nah .hbg::after { background: linear-gradient(180deg, rgba(28,28,28,0.6) 0%, rgba(28,28,28,0.8) 100%); } }
+  @media (max-width: 860px) {
+    .hero4.v-portrait { background: var(--ic-off-black); }
+    .hero4.v-portrait .hbg { position: relative; height: 68vh; min-height: 420px; }
+    .hero4.v-portrait .hb-portrait { left: -35%; width: 170%; object-position: 50% 12%; }
+    .hero4.v-portrait .hbg::after { background: linear-gradient(180deg, rgba(28,28,28,0) 45%, rgba(28,28,28,1) 100%); }
+    .hero4.v-portrait .hgrid { margin-top: -150px; padding-top: 0; gap: 28px; }
+    .hero4 .hgrid > .menu { max-width: none; }
+    .fit-grid { grid-template-columns: minmax(0, 1fr); }
+    .hero4 h1 { font-size: clamp(34px, 9vw, 44px); }
+    .hero4 .lead-q { font-size: 17px; }
+  }
+  .hero3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--ic-linen); }
+  .mosaic { position: relative; min-height: 520px; }
+  .mosaic .mg { position: absolute; inset: 0; display: grid; grid-template-columns: 1.25fr 1fr; grid-template-rows: minmax(0,1fr) minmax(0,1fr); gap: 6px; }
+  .mosaic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .mosaic .m1 { grid-row: 1 / 3; }
+  .hcontent { display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: clamp(36px, 4.5vw, 64px) clamp(24px, 6vw, 88px); max-width: 660px; }
+  .hcontent h1 { font-size: clamp(34px, 4vw, 52px); line-height: 1.04; text-wrap: balance; }
+  .hcontent .lead-q { font-size: 18px; color: var(--ic-ink-70); margin: 0 0 6px; }
+  .hcontent .menu a { padding: 12px 0; }
+  .hcontent .menu img { width: 56px; height: 56px; }
+  .hcontent .menu a { grid-template-columns: 56px minmax(0, 1fr) auto 20px; }
+  .intro-band { background: var(--ic-linen); border-top: 1px solid var(--ic-ink-12); }
+  .intro-band p { max-width: 720px; margin: 0 auto; padding: clamp(36px, 5vw, 56px) 0; text-align: center; font-size: 18px; line-height: 1.6; color: var(--ic-ink-70); }
+  @media (max-width: 860px) { .hero3 { grid-template-columns: minmax(0, 1fr); min-height: 0; } .mosaic { min-height: 0; aspect-ratio: 4 / 3; } .hcontent { max-width: none; } }
+  .hero-band { background: var(--ic-linen); }
+  .hero2 { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; padding-top: clamp(56px, 8vw, 104px); padding-bottom: clamp(56px, 8vw, 104px); }
+  .hero2 .intro { display: flex; flex-direction: column; gap: 20px; }
+  .hero2 h1 { font-size: clamp(38px, 5.4vw, 64px); line-height: 1.04; text-wrap: balance; }
+  .hero2 .intro p { font-size: 18px; line-height: 1.55; max-width: 560px; }
+  .menu { display: flex; flex-direction: column; background: var(--ic-white); border-radius: var(--radius-xl); box-shadow: var(--shadow-md); padding: 8px 20px; }
+  .menu a { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto 20px; gap: 16px; align-items: center; padding: 16px 0; color: var(--ic-off-black); }
+  .menu a + a { border-top: 1px solid var(--ic-ink-12); }
+  .menu img { width: 64px; height: 64px; object-fit: cover; border-radius: var(--radius-md); }
+  .menu .t { display: flex; flex-direction: column; gap: 4px; }
+  .menu .n { font-family: var(--font-display); font-weight: 700; font-size: clamp(20px, 2vw, 24px); line-height: 1.1; text-transform: lowercase; }
+  .menu .pr { font-family: var(--font-display); font-weight: 700; font-size: 22px; }
+  .menu .ar { color: var(--ic-ink-50); }
+  .menu a:hover .ar { color: var(--ic-coffee); }
+  @media (max-width: 860px) { .hero2 { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 420px) { .menu a { grid-template-columns: 52px minmax(0, 1fr) auto; } .menu img { width: 52px; height: 52px; } .menu .ar { display: none; } }
 </style>
 <link rel="stylesheet" href="assets/build/motion.9ee1c1ce5a.css">
 <script src="assets/build/motion.ebcfaec086.js" defer></script>
@@ -244,6 +488,37 @@
           "valueAddedTaxIncluded": true
         }
       }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.interior-coffee.com/markenblick.html#session",
+      "name": "markenblick session",
+      "serviceType": "Strategische Markenberatung live",
+      "description": "Individuelle Vorabanalyse von Website und Instagram, 60 Minuten persönliche strategische Beratung über Google Meet und eine kompakte schriftliche Zusammenfassung mit priorisierten Handlungsempfehlungen.",
+      "image": "https://www.interior-coffee.com/assets/markenblick-session.jpg",
+      "url": "https://www.interior-coffee.com/markenblick.html#session",
+      "provider": {
+        "@id": "https://www.interior-coffee.com/#organization"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Unternehmen, Selbstständige und Gründer"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.interior-coffee.com/markenblick.html#session",
+        "price": "390.00",
+        "priceCurrency": "EUR",
+        "seller": {
+          "@id": "https://www.interior-coffee.com/#organization"
+        },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "390.00",
+          "priceCurrency": "EUR",
+          "valueAddedTaxIncluded": true
+        }
+      }
     }
   ]
 }
@@ -253,8 +528,9 @@
 
 <header class="nav ic-header">
   <nav aria-label="Hauptnavigation">
-    <a class="brand" href="index.html" aria-label="interior coffee, Startseite"><img src="/assets/wordmark.svg" alt="interior coffee" width="5735" height="788"></a>
-    <div class="links">
+    <a class="brand" href="index.html" aria-label="interior coffee, Startseite"><img src="assets/wordmark.svg" alt="interior coffee" width="5735" height="788"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="hauptmenue" onclick="const h=this.closest('.nav');const o=h.classList.toggle('open');this.setAttribute('aria-expanded',o);this.querySelector('.t').textContent=o?'schließen':'menü';"><span class="t">menü</span><span class="bars" aria-hidden="true"></span></button>
+    <div class="links" id="hauptmenue">
       <a href="leistungen.html">leistungen</a>
       <a href="markenblick.html" aria-current="page">markenblick</a>
       <a href="projekte.html">projekte</a>
@@ -266,85 +542,46 @@
 </header>
 
 <main>
-  <section class="wrap hero">
-    <span class="eyebrow">markenblick · freshly brewed</span>
-    <h1>damit deine marke auf jedem kanal unverkennbar bleibt</h1>
-    <p>Mit KI sind Texte und Bilder in Sekunden fertig. Nur sehen sie dann aus wie bei allen anderen. Mit dem Markenblick Studio wird die KI zu deiner Art-Direktorin für Wort und Bild. Beim Check nehme ich mir deine Marke selbst vor.</p>
-  </section>
-
-  <section class="wrap products" aria-label="Produkte">
-    <div class="cards">
-
-      <article class="card" id="studio">
-        <img src="assets/markenblick-studio-sofa.jpg" alt="Markenblick Studio: ausgedrucktes Bilderraster auf einem beigen Sofa, davor Füße in schwarzen Heels" width="1200" height="1500" style="object-position:50% 25%">
-        <div class="body">
-          <div class="head">
-            <span class="eyebrow">selbst einrichten</span>
-            <h2>markenblick studio</h2>
-            <p class="promise">Deine KI-Art-Direktion für Wort und Bild</p>
-            <p class="summary-line">Ein digitales Setup für Lifestyle-Marken, mit dem du deinen eigenen KI-Markenassistenten für konsistente Markensprache, visuelle Identität und Content Creation einrichtest.</p>
-          </div>
-          <ul class="ticks">
-            <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>PDF-Leitfaden mit Beispielen und Anleitung für ChatGPT, Claude oder Gemini</li>
-            <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>Einrichtungs-Prompt, der dich Frage für Frage zu deiner fertigen Art-Direktorin führt</li>
-            <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>Systemprompt zum Selbstausfüllen, wenn du lieber ohne Fragen startest</li>
-          </ul>
-          <details class="more">
-            <summary><span>kaufen · fragen beantworten · einrichten</span><svg class="plus" aria-hidden="true" width="14" height="14" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary>
-            <div class="inner">
-              <p>Du brauchst dafür kein Technikwissen. Plane gut eine Stunde ein, am besten mit deinem Instagram-Profil daneben. Der Einrichtungs-Prompt baut aus deinen Antworten deine Art-Direktorin. Danach schreibt sie Texte in deinem Ton, prüft deine Fotos und formuliert Bild-Prompts.</p>
-            </div>
-          </details>
-          <div class="buy">
-            <div class="price"><strong>79 €</strong><span>einmalig, kein Abo</span></div>
-            <div class="terms">
-              <p>79 € inkl. 19 % USt. Nur für Unternehmen, Selbständige und Gründer, die für ihr Unternehmen kaufen.</p>
-              <p>Die Links kommen per E-Mail und sind mindestens 30 Tage abrufbar. Nach dem Versand des Download-Links ist keine Erstattung möglich.</p>
-            </div>
-            <a class="btn" href="https://buy.stripe.com/bJecN57trdyld193Mpbo404" target="_blank" rel="noopener">kaufen</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card" id="check">
-        <img src="assets/markenblick-check-laptop.jpg" alt="Markenblick Check: Hände mit Silberring tippen auf einer Laptop-Tastatur" width="1200" height="1500" style="object-position:50% 40%">
-        <div class="body">
-          <div class="head">
-            <span class="eyebrow">von mir geprüft</span>
-            <h2>markenblick check</h2>
-            <p class="promise">Deine Marke, mit meinem Blick von außen</p>
-            <p class="summary-line">Eine individuelle Markenanalyse für Lifestyle-Marken, die dir zeigt, wie stimmig dein aktueller Markenauftritt ist und wo Potenzial in deiner Positionierung, Bildsprache und Kommunikation liegt.</p>
-          </div>
-          <ul class="ticks">
-            <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>Bericht mit drei konkreten Schritten</li>
-            <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>drei Prompts und eine Audio-Zusammenfassung</li>
-            <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>in der Regel 5 Werktage nach deinem Fragebogen</li>
-          </ul>
-          <details class="more">
-            <summary><span>buchen · fragebogen ausfüllen · kaffee trinken</span><svg class="plus" aria-hidden="true" width="14" height="14" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary>
-            <div class="inner">
-              <p>Nach dem Check weißt du, wo deine Marke online unscharf wird, welche drei Dinge du als Erstes umsetzt und was du weglassen kannst. Dafür schaue ich mir deinen Instagram-Auftritt und deine Website so an, wie es deine Kunden tun.</p>
-            </div>
-          </details>
-          <div class="buy">
-            <div class="price"><strong>290 €</strong><span>einmalig, kein Abo</span></div>
-            <div class="terms">
-              <p>290 € inkl. 19 % USt. Nur für Unternehmen, Selbständige und Gründer, die für ihr Unternehmen buchen.</p>
-              <p>Kostenfrei stornierbar innerhalb von 14 Tagen, solange du den Fragebogen noch nicht eingereicht hast. Danach gelten die Pauschalen aus der <a href="leistungsbeschreibung-markenblick-check.html">Leistungsbeschreibung</a>.</p>
-            </div>
-            <a class="btn" href="https://book.stripe.com/5kQfZh297cuhgdldmZbo402" target="_blank" rel="noopener">buchen</a>
-          </div>
-        </div>
-      </article>
+  <section class="hero4 v-portrait" aria-label="Einstieg">
+    <div class="hbg"><img class="hb-portrait" src="assets/portrait.jpg" alt="" aria-hidden="true"></div>
+    <div class="wrap hgrid">
+      <div class="htext">
+        <span class="eyebrow">markenblick · freshly brewed</span>
+        <h1>damit deine marke nicht nur sichtbar, sondern spürbar wird</h1>
+        <p class="lead-q">Siehst du deine Marke so, wie andere sie wahrnehmen?</p>
+      </div>
+      <nav class="menu" aria-label="Die drei Angebote"><a href="#studio"><img src="assets/markenblick-studio-sofa.jpg" alt="" width="96" height="96" style="object-position:50% 25%"><span class="t"><span class="eyebrow">eigenständig mit ki</span><span class="n">markenblick studio</span></span><span class="pr">79 €</span><span class="ar"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v12M4 10l5 5 5-5"/></svg></span></a><a href="#check"><img src="assets/markenblick-check-laptop.jpg" alt="" width="96" height="96" style="object-position:50% 40%"><span class="t"><span class="eyebrow">individuelle analyse · schriftlich</span><span class="n">markenblick check</span></span><span class="pr">290 €</span><span class="ar"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v12M4 10l5 5 5-5"/></svg></span></a><a href="#session"><img src="assets/markenblick-session.jpg" alt="" width="96" height="96"><span class="t"><span class="eyebrow">strategische beratung · live</span><span class="n">markenblick session</span></span><span class="pr">390 €</span><span class="ar"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v12M4 10l5 5 5-5"/></svg></span></a></nav>
     </div>
-    <p class="credit"><strong>Erst Studio, später Check?</strong> Dein Signature Blend aus KI-Art-Direktion und meinem Blick von außen. Buchst du den Check innerhalb von 90 Tagen, rechne ich die 79&nbsp;€ an.</p>
+  </section>
+  <div class="band intro-band"><div class="wrap"><p>Markenblick hilft dir, deine Marke aus einer neuen Perspektive zu betrachten, ihre Außenwirkung zu schärfen und bewusstere Entscheidungen für deine Kommunikation zu treffen. Eigenständig mit KI, mit meinem Blick von außen oder gemeinsam im persönlichen Gespräch.</p></div></div>
+
+  <section class="split on-white" id="studio" aria-label="Markenblick Studio">
+    <div class="media"><img src="assets/markenblick-studio-sofa.jpg" alt="Markenblick Studio: ausgedrucktes Bilderraster auf einem beigen Sofa, davor Füße in schwarzen Heels" width="1200" height="1500" style="object-position:50% 25%"></div>
+    <div class="content">
+        <span class="eyebrow">eigenständig mit ki</span>
+        <h2>markenblick studio</h2>
+            <p class="promise">Deine KI-Art-Direktion für Wort und Bild</p>
+            <p class="summary">Du möchtest deine Markenkommunikation selbst gestalten, brauchst aber eine klare Struktur und ein Werkzeug, das deine Marke versteht?</p>
+            <ul class="ticks"><li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>PDF-Leitfaden mit Beispielen und Anleitung für ChatGPT, Claude oder Gemini</li><li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>Einrichtungs-Prompt mit geführten Fragen</li><li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>Systemprompt zum eigenständigen Ausfüllen</li></ul>
+            <ol class="steps"><li><span class="dot"></span>kaufen</li><li><span class="dot"></span>fragen beantworten</li><li><span class="dot"></span>einrichten</li></ol>
+            <div class="buyrow"><div class="price"><strong>79 €</strong><span>einmalig, kein Abo</span></div><a class="btn" href="https://buy.stripe.com/bJecN57trdyld193Mpbo404">kaufen</a></div>
+            <div class="fine"><p>79 € inkl. 19 % USt. Nur für Unternehmen, Selbständige und Gründer, die für ihr Unternehmen kaufen.</p><p>Die Links kommen per E-Mail und sind mindestens 30 Tage abrufbar. Nach dem Versand des Download-Links ist keine Erstattung möglich. Persönliche Anwendungsberatung ist nicht enthalten.</p></div>
+            <details class="more"><summary><span>mehr dazu</span><svg class="plus" aria-hidden="true" width="14" height="14" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><div class="inner"><p>Mit dem Markenblick Studio richtest du deinen eigenen KI-Markenassistenten ein. So gibst du deiner Bildsprache, deinen Texten und deinem Content eine gemeinsame Richtung, statt bei jeder Aufgabe neu anzufangen.</p><p>Du brauchst dafür kein Technikwissen. Plane gut eine Stunde ein, am besten mit deinem Instagram-Profil daneben. Der Einrichtungs-Prompt baut aus deinen Antworten deine Art-Direktorin. Danach schreibt sie Texte in deinem Ton, prüft deine Fotos und formuliert Bild-Prompts.</p></div></details>
+    </div>
   </section>
 
-  <section class="compare">
+  <section class="compare compare-light" aria-label="Beispiel Markenblick Studio">
     <div class="wrap">
+     <details class="ex">
+      <summary>
+        <span class="ex-tag">beispiel</span>
+        <span class="ex-title">gleicher auftrag. andere wirkung.</span>
+        <span class="ex-sub">Eine Caption im Vergleich: ohne Markenkontext und mit deiner KI-Art-Direktorin.</span>
+        <span class="plus" aria-hidden="true"></span>
+      </summary>
+      <div class="ex-body">
       <div>
-        <h2>derselbe auftrag, zwei ergebnisse</h2>
-        <p class="task">Auftrag: <span>Schreib eine Caption für handgedrehte Keramikschalen, ab Samstag im Laden.</span></p>
+        <p class="task">Das Briefing: <span>Schreib eine Caption für handgedrehte Keramikschalen, ab Samstag im Laden.</span></p>
       </div>
       <div class="grid">
         <figure class="before">
@@ -357,41 +594,107 @@
         </figure>
       </div>
       <p class="note">Beispiel mit der erfundenen Marke Feldraum aus dem Studio-PDF.</p>
+      </div>
+     </details>
     </div>
   </section>
 
-  <section class="wrap person">
+  <section class="split on-linen flip" id="check" aria-label="Markenblick Check">
+    <div class="media"><img src="assets/markenblick-check-laptop.jpg" alt="Markenblick Check: Hände mit Silberring tippen auf einer Laptop-Tastatur" width="1200" height="1500" style="object-position:50% 40%"></div>
+    <div class="content">
+        <span class="eyebrow">individuelle analyse · schriftlich</span>
+        <h2>markenblick check</h2>
+            <p class="promise">Deine Marke, mit meinem Blick von außen</p>
+            <p class="summary">Du weißt, wofür deine Marke stehen soll, möchtest aber wissen, ob dein digitaler Auftritt das auch vermittelt?</p>
+            <ul class="ticks"><li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>Individueller Bericht mit drei konkreten Schritten</li><li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>Drei Prompts und eine Audio-Zusammenfassung</li><li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>In der Regel fünf Werktage nach Eingang deines Fragebogens</li></ul>
+            <ol class="steps"><li><span class="dot"></span>buchen</li><li><span class="dot"></span>fragebogen ausfüllen</li><li><span class="dot"></span>kaffee trinken</li></ol>
+            <div class="buyrow"><div class="price"><strong>290 €</strong><span>einmalig, kein Abo</span></div><a class="btn" href="https://book.stripe.com/5kQfZh297cuhgdldmZbo402">buchen</a></div>
+            <div class="fine"><p>290 € inkl. 19 % USt. Nur für Unternehmen, Selbständige und Gründer, die für ihr Unternehmen buchen.</p><p>Kostenfrei stornierbar innerhalb von 14 Tagen, solange du den Fragebogen noch nicht eingereicht hast. Danach gelten die Pauschalen aus der <a href="leistungsbeschreibung-markenblick-check.html">Leistungsbeschreibung</a>.</p></div>
+            <details class="more"><summary><span>mehr dazu</span><svg class="plus" aria-hidden="true" width="14" height="14" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><div class="inner"><p>Ich betrachte deine Website und dein Instagram-Profil aus einer professionellen Außenperspektive und zeige dir, wo deine Positionierung, Bildsprache und Kommunikation noch nicht zusammenspielen.</p><p>Du erhältst konkrete Empfehlungen, mit denen du deine nächsten Schritte selbstständig angehen kannst. Ganz ohne persönlichen Termin.</p><p>Der Check basiert auf deinen Angaben und meinem Blick auf deinen bestehenden Auftritt. Je klarer du deine Ziele und deine Marke beschreiben kannst, desto gezielter kann ich meine Empfehlungen darauf abstimmen.</p></div></details>
+    </div>
+  </section>
+
+  <section class="split on-coffee dark" id="session" aria-label="Markenblick Session">
+    <div class="media"><img src="assets/markenblick-session.jpg" alt="Markenblick Session: Telefonhörer und Visitenkarten von interior coffee vor einem Samtsofa" width="941" height="1672" style="object-position: 50% 55%"></div>
+    <div class="content">
+        <span class="eyebrow">strategische beratung · live</span>
+        <h2>markenblick session</h2>
+            <p class="promise">Klarheit für deine Marke, gemeinsam im Gespräch</p>
+            <p class="summary">Du spürst, dass dein Markenauftritt noch nicht das vermittelt, was du eigentlich ausdrücken möchtest, kannst aber nicht genau benennen, woran es liegt?</p>
+            <ul class="ticks"><li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>Individuelle Vorabanalyse von Website und Instagram</li><li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>60 Minuten persönliche strategische Beratung</li><li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#492F27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5l3 3 6-7"/></svg>Kompakte schriftliche Zusammenfassung mit priorisierten Handlungsempfehlungen</li></ul>
+            <ol class="steps"><li><span class="dot"></span>termin wählen</li><li><span class="dot"></span>bezahlen</li><li><span class="dot"></span>fragebogen ausfüllen</li></ol>
+            <div class="buyrow"><div class="price"><strong>390 €</strong><span>einmalig, kein Abo</span></div><a class="btn" href="https://cal.meetergo.com/interior-coffee/markenblick-session" target="_blank" rel="noopener">termin buchen</a></div>
+            <div class="fine"><p>390 € inkl. 19 % USt. Nur für Unternehmen, Selbständige und Gründer, die für ihr Unternehmen buchen.</p><p>Du bezahlst innerhalb von 48 Stunden nach der Buchung, sonst wird der Termin wieder freigegeben. Nach Zahlungseingang bekommst du den Fragebogen, und meine Vorbereitung startet. Deshalb kannst du bis 7 Tage vor dem Termin kostenfrei stornieren. Danach behalte ich 50 % ein, bei Nichterscheinen 90 %. Einmal kostenfrei verlegen kannst du den Termin bis 48 Stunden vorher. Alle Details stehen in der <a href="leistungsbeschreibung-markenblick-session.html">Leistungsbeschreibung</a>.</p></div>
+            <details class="more"><summary><span>mehr dazu</span><svg class="plus" aria-hidden="true" width="14" height="14" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><div class="inner"><p>In der Markenblick Session betrachten wir gemeinsam deine Marke, hinterfragen ihre aktuelle Ausrichtung und entwickeln eine klare Richtung für deine nächsten Entscheidungen.</p><p>Ich analysiere deinen digitalen Markenauftritt vor unserem Termin. Im persönlichen Gespräch können wir tiefer gehen, Zusammenhänge erkennen und offene Fragen klären, die sich über einen Fragebogen allein nicht beantworten lassen. So wird aus einer Außenperspektive ein strategischer Austausch, der dir hilft, deine nächsten Maßnahmen bewusst zu priorisieren.</p></div></details>
+    </div>
+  </section>
+
+  <div class="band band-white fit-band"><section class="wrap fit">
+    <h2>welches angebot passt zu dir?</h2>
+    <div class="fit-grid">
+      <div><span class="eyebrow">eigenständig mit ki</span><h3>markenblick studio</h3><p>Du möchtest eigenständig arbeiten und brauchst ein Gerüst für deine KI-gestützte Markenkommunikation.</p><a href="#studio">zum studio</a></div>
+      <div><span class="eyebrow">individuelle analyse · schriftlich</span><h3>markenblick check</h3><p>Du hast eine Vorstellung von deiner Marke und möchtest eine unabhängige Einschätzung mit konkreten Empfehlungen, ohne einen Termin vereinbaren zu müssen.</p><a href="#check">zum check</a></div>
+      <div><span class="eyebrow">strategische beratung · live</span><h3>markenblick session</h3><p>Du möchtest deine Marke gemeinsam hinterfragen, Unklarheiten auflösen und die nächsten Entscheidungen im persönlichen Austausch treffen.</p><a href="#session">zur session</a></div>
+    </div>
+  </section></div>
+
+  <div class="band credit-sep"><div class="wrap"><p><strong>erst studio, später check oder session?</strong> Starte eigenständig mit deiner KI-Art-Direktion und ergänze sie bei Bedarf um meinen persönlichen Blick auf deine Marke. Buchst du innerhalb von 90 Tagen den Markenblick Check oder die Markenblick Session, rechne ich dir die 79&nbsp;€ für das Studio an.</p></div></div>
+
+  
+
+  <div class="band band-black dark-band"><section class="wrap person">
     <img src="assets/portrait.jpg" alt="Jenny" loading="lazy">
     <div class="text">
       <span class="eyebrow">die person dahinter</span>
       <h2>wer hier hinschaut</h2>
-      <p>Ich bin Jenny, Marketing- und Brandstrategin in München. Ich habe selbst eine kleine Marke geführt und für Fashion und Lifestyle-Marken gearbeitet.</p>
+      <p>Ich bin Jenny, Marketing- und Brandstrategin in München. Seit über zehn Jahren beschäftige ich mich beruflich mit Marketing und Kommunikation. Ich habe selbst eine kleine Marke geführt und Fashion- und Lifestyle-Marken begleitet.</p>
+      <p>KI eröffnet neue Möglichkeiten. Mein Gespür für Ästhetik, Markenwahrnehmung und strategische Zusammenhänge gibt ihnen eine Richtung. Wie das in der Praxis aussieht, zeigt dir interior coffee selbst.</p>
       <a class="btn-outline" href="ueber-mich.html">mehr über mich</a>
     </div>
-  </section>
+  </section></div>
 
-  <section class="wrap faq">
+  <div class="band next-band"><section class="wrap next">
+    <h2>aus klarheit wird veränderung</h2>
+    <p>Markenblick gibt dir eine strategische Richtung und konkrete Ansatzpunkte. Möchtest du diese gemeinsam mit mir umsetzen, begleite ich dich bei Bedarf in einem Brand Sprint oder in einer langfristigen Brand Begleitung.</p>
+    <p>Markenblick steht für Analyse und Ausrichtung. Der Brand Sprint verbindet Strategie und operative Umsetzung. Die Brand Begleitung bietet langfristige Unterstützung in Marketing und Markenentwicklung. Eine Anschlussbuchung ist nicht erforderlich.</p>
+    <a class="btn-outline" href="leistungen.html">zu den leistungen</a>
+  </section></div>
+
+  <div class="band band-linen"><section class="wrap faq">
     <h2>bevor du fragst</h2>
     <div class="list">
-      <details><summary>Brauche ich ein Bezahlabo bei ChatGPT, Claude oder Gemini?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Ein Konto bei ChatGPT, Claude oder Gemini brauchst du selbst. Eigene GPTs gibt es bei ChatGPT in der Regel nur im Bezahlabo. Mit dem kostenlosen ChatGPT fügst du deinen fertigen Prompt einfach als erste Nachricht in einen neuen Chat ein.</p></details>
-      <details><summary>Kann ich das Studio für mehrere Marken nutzen?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Ja, für alle Marken deines Unternehmens. Du spielst den Einrichtungs-Prompt für jede Marke einmal durch, dann hat jede ihre eigene Art-Direktorin. Für ein anderes Unternehmen brauchst du einen eigenen Kauf.</p></details>
-      <details><summary>Was passiert nach dem Kauf des Markenblick Studios?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Du bekommst automatisch eine E-Mail mit dem Download-Link für das PDF, dem Link zu den Prompts und deinem persönlichen Code für die Anrechnung auf den Check. Beide Links sind mindestens 30 Tage abrufbar. Lade das PDF in dieser Zeit herunter und leg dir eine eigene Kopie der Prompts an. Funktioniert ein Link nicht, schreib mir an <a href="mailto:hello@interior-coffee.com">hello@interior-coffee.com</a>.</p></details>
-      <details><summary>Hilfst du mir beim Einrichten des Studios?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Die Anleitung im PDF führt dich Schritt für Schritt durch die Einrichtung. Bei technischen Fragen zum Download schreibst du mir an <a href="mailto:hello@interior-coffee.com">hello@interior-coffee.com</a>. Eine persönliche Beratung zur Anwendung ist nicht dabei.</p></details>
-      <details><summary>Was schaust du dir beim Markenblick Check genau an?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Auf Instagram deine Bio, deine Highlights und deine letzten 12 Beiträge. Auf deiner Website die Startseite, die Über-uns-Seite und bei Shops eine Produktseite. Die drei Prompts sind für Text, Bildstil und deinen Markensteckbrief.</p></details>
-      <details><summary>Was ist beim Markenblick Check nicht dabei?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Newsletter, Pinterest, TikTok, Anzeigen, Verpackung, Shop-Technik, Zahlen und Statistiken, ein Redesign und die Umsetzung. Rückfragen zum Bericht beantworte ich einmal per E-Mail innerhalb von 14 Tagen.</p></details>
-      <details><summary>Muss ich für den Markenblick Check telefonieren?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Nein. Du buchst, füllst den Fragebogen aus und bekommst deinen Bericht per Mail. Du musst dich niemandem erklären, der Fragebogen reicht mir.</p></details>
-      <details><summary>Schreibt den Bericht eine KI?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Die Einschätzung und die Empfehlungen kommen von mir. KI-Werkzeuge nutze ich unterstützend, zum Beispiel für die Audio-Zusammenfassung. Auch die Stimmen darin können von einer KI stammen.</p></details>
-      <details><summary>Kann ich privat kaufen?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Nein. Studio und Check gibt es nur für Unternehmen, Selbständige und Gründer, die für ihr Unternehmen kaufen. So steht es auch in meinen <a href="agb.html">AGB</a>.</p></details>
-      <details><summary>Mein Unternehmen sitzt nicht in Deutschland.<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Schreib mir vor dem Kauf an <a href="mailto:hello@interior-coffee.com">hello@interior-coffee.com</a>, dann klären wir die Rechnung ohne deutsche Umsatzsteuer.</p></details>
+      <details class="group"><summary>zum studio<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><div class="qs">
+        <details><summary>Brauche ich ein Bezahlabo bei ChatGPT, Claude oder Gemini?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Ein Konto bei ChatGPT, Claude oder Gemini brauchst du selbst. Eigene GPTs gibt es bei ChatGPT in der Regel nur im Bezahlabo. Mit dem kostenlosen ChatGPT fügst du deinen fertigen Prompt einfach als erste Nachricht in einen neuen Chat ein.</p></details>
+        <details><summary>Kann ich das Studio für mehrere Marken nutzen?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Ja, für alle Marken deines Unternehmens. Du spielst den Einrichtungs-Prompt für jede Marke einmal durch, dann hat jede ihre eigene Art-Direktorin. Für ein anderes Unternehmen brauchst du einen eigenen Kauf.</p></details>
+        <details><summary>Was passiert nach dem Kauf des Markenblick Studios?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Du bekommst automatisch eine E-Mail mit dem Download-Link für das PDF, dem Link zu den Prompts und deinem persönlichen Code für die Anrechnung auf den <span>Check oder die Session</span>. Beide Links sind mindestens 30 Tage abrufbar. Lade das PDF in dieser Zeit herunter und leg dir eine eigene Kopie der Prompts an. Funktioniert ein Link nicht, schreib mir an <a href="mailto:hello@interior-coffee.com">hello@interior-coffee.com</a>.</p></details>
+        <details><summary>Hilfst du mir beim Einrichten des Studios?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Die Anleitung im PDF führt dich Schritt für Schritt durch die Einrichtung. Bei technischen Fragen zum Download schreibst du mir an <a href="mailto:hello@interior-coffee.com">hello@interior-coffee.com</a>. Eine persönliche Beratung zur Anwendung ist nicht dabei.</p></details>
+      </div></details>
+      <details class="group"><summary>zum check<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><div class="qs">
+        <details><summary>Was schaust du dir beim Markenblick Check genau an?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Auf Instagram deine Bio, deine Highlights und deine letzten 12 Beiträge. Auf deiner Website die Startseite, die Über-uns-Seite und bei Shops eine Produktseite. Die drei Prompts sind für Text, Bildstil und deinen Markensteckbrief.</p></details>
+        <details><summary>Was ist beim Markenblick Check nicht dabei?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Newsletter, Pinterest, TikTok, Anzeigen, Verpackung, Shop-Technik, Zahlen und Statistiken, ein Redesign und die Umsetzung. Rückfragen zum Bericht beantworte ich einmal per E-Mail innerhalb von 14 Tagen.</p></details>
+        <details><summary>Muss ich für den Markenblick Check telefonieren?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Nein. Du buchst, füllst den Fragebogen aus und bekommst deinen Bericht per Mail. Du musst dich niemandem erklären, der Fragebogen reicht mir.</p></details>
+        <details><summary>Schreibt den Bericht eine KI?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Die Einschätzung und die Empfehlungen kommen von mir. KI-Werkzeuge nutze ich unterstützend, zum Beispiel für die Audio-Zusammenfassung. Auch die Stimmen darin können von einer KI stammen.</p></details>
+      </div></details>
+      <details class="group"><summary>zur session<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><div class="qs">
+        <details><summary>Was ist der Unterschied zwischen Check und Session?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Beim Check erhältst du eine individuelle schriftliche Analyse auf Basis deines Fragebogens. In der Session analysiere ich deinen Auftritt vorab und wir besprechen deine Marke persönlich. Dadurch kann ich gezielt nachfragen, Unklarheiten auflösen und gemeinsam mit dir die nächsten Schritte priorisieren.</p></details>
+        <details><summary>Was schaust du dir vor der Session an?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Deine Website und dein Instagram-Profil sowie deine Angaben im Fragebogen.</p></details>
+        <details><summary>Bekomme ich nach der Session etwas Schriftliches?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Ja. Nach der Session bekommst du eine kompakte schriftliche Zusammenfassung mit priorisierten Handlungsempfehlungen.</p></details>
+        <details><summary>Kann ich den Termin verschieben?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Ja, einmal kostenfrei bis 48 Stunden vor dem Termin. Kostenfrei stornieren kannst du bis 7 Tage vor dem Termin, weil meine Vorbereitung nach Zahlungseingang startet. Wenn du die Session nicht innerhalb von 48 Stunden nach der Buchung bezahlst, gebe ich den Termin wieder frei.</p></details>
+        <details><summary>Ist die Umsetzung enthalten?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Nein. Markenblick liefert Analyse, Orientierung und Lösungsansätze. Die operative Umsetzung kannst du separat buchen.</p></details>
+      </div></details>
+      <details class="group"><summary>allgemein<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><div class="qs">
+        <details><summary>Kann ich privat kaufen?<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Nein. <span>Studio, Check und Session</span> gibt es nur für Unternehmen, Selbständige und Gründer, die für ihr Unternehmen kaufen. So steht es auch in meinen <a href="agb.html">AGB</a>.</p></details>
+        <details><summary>Mein Unternehmen sitzt nicht in Deutschland.<svg class="plus" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg></summary><p>Schreib mir vor dem Kauf an <a href="mailto:hello@interior-coffee.com">hello@interior-coffee.com</a>, dann klären wir die Rechnung ohne deutsche Umsatzsteuer.</p></details>
+      </div></details>
     </div>
-  </section>
+  </section></div>
 </main>
 
 <footer>
   <div class="cols">
     <div class="brandcol">
       <img class="mark" src="assets/ic-mark-white.png" alt="">
-      <img class="word" src="/assets/wordmark-linen.svg" alt="interior coffee" width="5735" height="788">
+      <img class="word" src="assets/wordmark-linen.svg" alt="interior coffee" width="5735" height="788">
       <p>marketing. branding. content. <span style="display:block">freshly brewed for lifestyle labels.</span></p>
     </div>
     <div class="col">
