@@ -378,7 +378,7 @@
   .hcontent .lead-q { font-size: 18px; color: var(--ic-ink-70); margin: 0 0 6px; }
   .hcontent .menu a { padding: 12px 0; }
   .hcontent .menu img { width: 56px; height: 56px; }
-  .hcontent .menu a { grid-template-columns: 56px minmax(0, 1fr) auto 20px; }
+  .hcontent .menu a { grid-template-columns: 56px minmax(0, 1fr) auto; }
   .intro-band { background: var(--ic-linen); border-top: 1px solid var(--ic-ink-12); }
   .intro-band p { max-width: 720px; margin: 0 auto; padding: clamp(36px, 5vw, 56px) 0; text-align: center; font-size: 18px; line-height: 1.6; color: var(--ic-ink-70); }
   @media (max-width: 860px) { .hero3 { grid-template-columns: minmax(0, 1fr); min-height: 0; } .mosaic { min-height: 0; aspect-ratio: 4 / 3; } .hcontent { max-width: none; } }
@@ -388,13 +388,13 @@
   .hero2 h1 { font-size: clamp(38px, 5.4vw, 64px); line-height: 1.04; text-wrap: balance; }
   .hero2 .intro p { font-size: 18px; line-height: 1.55; max-width: 560px; }
   .menu { display: flex; flex-direction: column; background: var(--ic-white); border-radius: var(--radius-xl); box-shadow: var(--shadow-md); padding: 8px 20px; }
-  .menu a { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto 20px; gap: 16px; align-items: center; padding: 16px 0; color: var(--ic-off-black); }
+  .menu a { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 16px 0; color: var(--ic-off-black); }
   .menu a + a { border-top: 1px solid var(--ic-ink-12); }
   .menu img { width: 64px; height: 64px; object-fit: cover; border-radius: var(--radius-md); }
   .menu .t { display: flex; flex-direction: column; gap: 4px; }
   .menu .n { font-family: var(--font-display); font-weight: 700; font-size: clamp(20px, 2vw, 24px); line-height: 1.1; text-transform: lowercase; }
   .menu .pr { font-family: var(--font-display); font-weight: 700; font-size: 22px; }
-  .menu .ar { color: var(--ic-ink-50); }
+  .menu .ar { display: none; }
   .menu a:hover .ar { color: var(--ic-coffee); }
   @media (max-width: 860px) { .hero2 { grid-template-columns: minmax(0, 1fr); } }
   @media (max-width: 420px) { .menu a { grid-template-columns: 52px minmax(0, 1fr) auto; } .menu img { width: 52px; height: 52px; } .menu .ar { display: none; } }
