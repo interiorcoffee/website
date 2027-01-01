@@ -108,6 +108,7 @@
 <link rel="stylesheet" href="assets/build/motion.9ee1c1ce5a.css">
 <link rel="stylesheet" href="assets/build/navmenu.87f340266c.css">
 <script src="assets/build/motion.ebcfaec086.js" defer></script>
+<style>@font-face{font-family:"Classico";src:url("assets/build/font.e16be93c81.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}</style>
 </head>
 <body>
 
@@ -896,7 +897,7 @@ img { display: block; max-width: 100%; }
     <div class="hero-wash" style="position:absolute;inset:0;background:linear-gradient(100deg, rgba(28,28,28,0.78) 0%, rgba(28,28,28,0.6) 30%, rgba(28,28,28,0.3) 48%, rgba(28,28,28,0.05) 64%, rgba(28,28,28,0) 76%)"></div>
     <div class="hero-inner" style="position:relative;height:100%;max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,32px);display:flex;flex-direction:column;justify-content:center;gap:26px">
       <span class="hero-eyebrow" style="font-family:var(--font-sans);font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:rgba(236,235,227,0.7)">jenny kluth · freelance</span>
-      <h1 class="hero-ink" style="margin:0;font-family:var(--font-display);font-weight:700;font-size:clamp(40px,5.4vw,76px);line-height:1.0;letter-spacing:-0.015em;text-transform:lowercase;color:var(--ic-linen)">marketing.<br>branding.<br>content.</h1>
+      <h1 class="hero-ink" style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(46px,6.6vw,96px);line-height:0.98;letter-spacing:-0.025em;text-transform:lowercase;color:var(--ic-linen)">marketing.<br>branding.<br>content.</h1>
       <p class="hero-ink" style="margin:0;font-family:var(--font-sans);font-size:clamp(20px,2.8vw,24px);line-height:1.3;color:var(--ic-linen);opacity:0.92">freshly brewed for lifestyle labels.</p>
       <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><p class="hero-copy" style="margin:0;font-family:var(--font-sans);font-size:18px;line-height:1.5;color:rgba(236,235,227,0.8);max-width:520px;text-wrap:pretty">Ich entwickle Strategie, Kampagnen und Content für Marken aus Beauty, Fashion, Interior, Food und Hospitality. Dein Signature Blend für eine Marke, die sich nach etwas anfühlt.</p></sc-if>
       <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><p class="hero-copy" style="margin:0;font-family:var(--font-sans);font-size:18px;line-height:1.5;color:rgba(236,235,227,0.8);max-width:520px;text-wrap:pretty">I develop strategy, campaigns and content for brands in beauty, fashion, interior, food and hospitality. Your signature blend for a brand that feels like something.</p></sc-if>
@@ -907,43 +908,45 @@ img { display: block; max-width: 100%; }
     </div>
   </section>
 
-  <section style="background:var(--ic-coffee);padding:104px clamp(20px,5vw,32px)">
+  <section style="background:var(--ic-coffee);padding:clamp(96px,14vw,180px) clamp(20px,5vw,32px)">
     <div data-reveal="" style="max-width:1080px;margin:0 auto;text-align:center;display:flex;flex-direction:column;gap:24px;align-items:center">
       <span style="font-family:var(--font-sans);font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--ic-paper-50)">interior coffee</span>
-      <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><p style="margin:0;font-family:var(--font-display);font-weight:700;font-size:clamp(19px,5.6vw,44px);line-height:1.25;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-linen)"><span style="display:block">gute marken hinterlassen ein gefühl.</span></p></sc-if>
-      <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:var(--font-display);font-weight:700;font-size:clamp(19px,5.6vw,44px);line-height:1.25;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-linen)"><span style="display:block">good brands leave a feeling behind.</span></p></sc-if>
+      <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><p style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(34px,7.4vw,104px);line-height:1.0;letter-spacing:-0.025em;text-wrap:balance;text-transform:lowercase;color:var(--ic-linen)"><span style="display:block">gute marken hinterlassen ein gefühl.</span></p></sc-if>
+      <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><p style="margin:16px 0 0;max-width:30em;font-family:var(--font-sans);font-size:clamp(16px,1.4vw,19px);line-height:1.6;color:rgba(236,235,227,0.78);text-wrap:pretty">Ich denke Marke, Kampagne und Kanal zusammen. So funktioniert jede Geschichte für sich und zahlt trotzdem auf deine Marke ein.</p></sc-if>
+      <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(34px,7.4vw,104px);line-height:1.0;letter-spacing:-0.025em;text-wrap:balance;text-transform:lowercase;color:var(--ic-linen)"><span style="display:block">good brands leave a feeling behind.</span></p></sc-if>
+      <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><p style="margin:16px 0 0;max-width:30em;font-family:var(--font-sans);font-size:clamp(16px,1.4vw,19px);line-height:1.6;color:rgba(236,235,227,0.78);text-wrap:pretty">I think brand, campaign and channel together. That way every story works on its own and still pays into your brand.</p></sc-if>
     </div>
   </section>
 
   <section style="max-width:1280px;margin:0 auto;padding:112px clamp(20px,5vw,32px)">
-    <div data-reveal="" style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:56px">
+    <div data-reveal="" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 32px;margin-bottom:56px">
       <div style="display:flex;flex-direction:column;gap:16px">
         <span style="font-family:var(--font-sans);font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--ic-ink-50)">01 · <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">leistungen</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">services</sc-if></span>
-        <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><h2 style="margin:0;font-family:var(--font-display);font-weight:700;font-size:clamp(29px,5vw,44px);line-height:1.1;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">wofür du mich buchen kannst</h2></sc-if>
+        <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><h2 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(36px,6vw,68px);line-height:1.02;letter-spacing:-0.02em;text-transform:lowercase;color:var(--ic-off-black)">wofür du mich buchen kannst</h2></sc-if>
         <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><p style="margin:0;max-width:34em;font-family:var(--font-sans);font-size:18px;line-height:1.5;color:var(--ic-ink-70);text-wrap:pretty">Marke, Kampagne, Kanal. Jede Ebene einzeln oder alle 3 als Signature Blend.</p></sc-if>
-        <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><h2 style="margin:0;font-family:var(--font-display);font-weight:700;font-size:clamp(29px,5vw,44px);line-height:1.1;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">what you can book me for</h2></sc-if>
+        <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><h2 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(36px,6vw,68px);line-height:1.02;letter-spacing:-0.02em;text-transform:lowercase;color:var(--ic-off-black)">what you can book me for</h2></sc-if>
         <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><p style="margin:0;max-width:34em;font-family:var(--font-sans);font-size:18px;line-height:1.5;color:var(--ic-ink-70);text-wrap:pretty">Brand, campaign, channel. Each layer on its own or all 3 as a signature blend.</p></sc-if>
       </div>
-      <a href="leistungen.html" style="font-family:var(--font-sans);font-size:15px;font-weight:500;text-transform:lowercase;color:var(--ic-off-black);text-decoration:none;border-bottom:1px solid var(--ic-ink-30);padding-bottom:3px;white-space:nowrap" style-hover="opacity:0.7"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">alle leistungen</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">all services</sc-if></a>
+      <a href="leistungen.html" style="font-family:var(--font-sans);font-size:12px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--ic-off-black);text-decoration:none;white-space:nowrap" style-hover="opacity:0.7"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">( alle leistungen )</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">( all services )</sc-if></a>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px">
       <a href="leistungen.html#branding-positionierung" class="ic-lift ic-service" data-reveal="" style="text-decoration:none;color:inherit;background:var(--ic-linen-soft);border:1px solid var(--ic-ink-12);border-radius:var(--radius-lg);padding:36px 28px 40px;display:flex;flex-direction:column;gap:14px">
-        <h3 style="margin:0;font-family:var(--font-display);font-weight:700;font-size:clamp(20px,2.6vw,28px);line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">branding &amp; positionierung</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">branding &amp; positioning</sc-if></h3>
+        <h3 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(24px,2.8vw,32px);line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">branding &amp; positionierung</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">branding &amp; positioning</sc-if></h3>
         <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><p style="margin:0;font-family:var(--font-sans);font-size:16px;line-height:1.5;color:var(--ic-ink-70);text-wrap:pretty">Für dich, wenn du selbst nicht mehr genau sagen kannst, wofür deine Marke steht.</p></sc-if>
         <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:var(--font-sans);font-size:16px;line-height:1.5;color:var(--ic-ink-70);text-wrap:pretty">For you if you can no longer say exactly what your brand stands for.</p></sc-if>
       </a>
       <a href="leistungen.html#konzept-kreation" class="ic-lift ic-service" data-reveal="0.08" style="text-decoration:none;color:inherit;background:var(--ic-linen-soft);border:1px solid var(--ic-ink-12);border-radius:var(--radius-lg);padding:36px 28px 40px;display:flex;flex-direction:column;gap:14px">
-        <h3 style="margin:0;font-family:var(--font-display);font-weight:700;font-size:clamp(20px,2.6vw,28px);line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">konzept &amp; kreation</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">concept &amp; creation</sc-if></h3>
+        <h3 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(24px,2.8vw,32px);line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">konzept &amp; kreation</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">concept &amp; creation</sc-if></h3>
         <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><p style="margin:0;font-family:var(--font-sans);font-size:16px;line-height:1.5;color:var(--ic-ink-70);text-wrap:pretty">Für dich, wenn eine Kampagne oder ein Shooting ansteht und die Idee noch fehlt.</p></sc-if>
         <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:var(--font-sans);font-size:16px;line-height:1.5;color:var(--ic-ink-70);text-wrap:pretty">For you if a campaign or shoot is coming up and the idea is still missing.</p></sc-if>
       </a>
       <a href="leistungen.html#content-kanaele" class="ic-lift ic-service" data-reveal="0.16" style="text-decoration:none;color:inherit;background:var(--ic-linen-soft);border:1px solid var(--ic-ink-12);border-radius:var(--radius-lg);padding:36px 28px 40px;display:flex;flex-direction:column;gap:14px">
-        <h3 style="margin:0;font-family:var(--font-display);font-weight:700;font-size:clamp(20px,2.6vw,28px);line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">content &amp; kanäle</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">content &amp; channels</sc-if></h3>
+        <h3 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(24px,2.8vw,32px);line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">content &amp; kanäle</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">content &amp; channels</sc-if></h3>
         <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><p style="margin:0;font-family:var(--font-sans);font-size:16px;line-height:1.5;color:var(--ic-ink-70);text-wrap:pretty">Für dich, wenn Feed, Newsletter und Website nach deiner Marke aussehen sollen und dir die Zeit dafür fehlt.</p></sc-if>
         <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:var(--font-sans);font-size:16px;line-height:1.5;color:var(--ic-ink-70);text-wrap:pretty">For you if your feed, newsletter and website should look like your brand and you lack the time for it.</p></sc-if>
       </a>
       <a href="leistungen.html#brand-begleitung" class="ic-lift ic-service" data-reveal="0.24" style="text-decoration:none;color:inherit;background:var(--ic-linen-soft);border:1px solid var(--ic-ink-12);border-radius:var(--radius-lg);padding:36px 28px 40px;display:flex;flex-direction:column;gap:14px">
-        <h3 style="margin:0;font-family:var(--font-display);font-weight:700;font-size:clamp(20px,2.6vw,28px);line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">brand begleitung</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">brand care</sc-if></h3>
+        <h3 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(24px,2.8vw,32px);line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">brand begleitung</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">brand care</sc-if></h3>
         <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><p style="margin:0;font-family:var(--font-sans);font-size:16px;line-height:1.5;color:var(--ic-ink-70);text-wrap:pretty">Für dich, wenn du alle 3 Ebenen in einer Hand willst und jemanden, der dranbleibt.</p></sc-if>
         <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:var(--font-sans);font-size:16px;line-height:1.5;color:var(--ic-ink-70);text-wrap:pretty">For you if you want all 3 layers in one pair of hands and someone who stays on it.</p></sc-if>
       </a>
@@ -952,23 +955,23 @@ img { display: block; max-width: 100%; }
 
   <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><section style="background:var(--ic-linen-soft);border-top:1px solid var(--ic-ink-12);border-bottom:1px solid var(--ic-ink-12);padding:104px clamp(20px,5vw,32px);margin-bottom:112px">
     <div style="max-width:1216px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
-      <div data-reveal="" style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap">
+      <div data-reveal="" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 32px;flex-wrap:wrap">
         <div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
           <span style="font-family:var(--font-sans);font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--ic-ink-50)">02 · markenblick</span>
-          <h2 style="margin:0;font-family:var(--font-display);font-weight:700;font-size:clamp(29px,5vw,44px);line-height:1.1;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black);text-wrap:balance">deine marke, auf jedem kanal unverkennbar</h2>
+          <h2 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(36px,6vw,68px);line-height:1.02;letter-spacing:-0.02em;text-transform:lowercase;color:var(--ic-off-black);text-wrap:balance">deine marke, auf jedem kanal unverkennbar</h2>
         </div>
-        <a href="markenblick.html" style="font-family:var(--font-sans);font-size:15px;font-weight:500;text-transform:lowercase;color:var(--ic-off-black);text-decoration:none;border-bottom:1px solid var(--ic-ink-30);padding-bottom:3px;white-space:nowrap" style-hover="opacity:0.7">markenblick entdecken</a>
+        <a href="markenblick.html" style="font-family:var(--font-sans);font-size:12px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--ic-off-black);text-decoration:none;white-space:nowrap" style-hover="opacity:0.7">( markenblick entdecken )</a>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px">
         <a class="ic-lift" data-reveal="" href="markenblick.html#studio" style="display:grid;grid-template-columns:1fr;grid-template-rows:240px 1fr;border-radius:var(--radius-xl);background:var(--ic-white);border:1px solid var(--ic-ink-12);box-shadow:var(--shadow-md);overflow:hidden;text-decoration:none">
           <div style="position:relative;height:240px;overflow:hidden"><img class="ic-zoom" src="assets/markenblick-studio-sofa.jpg" alt="Ausgedrucktes Bilderraster auf einem beigen Sofa, davor Füße in schwarzen Heels, von oben fotografiert" width="1200" height="1500" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block"></div>
           <div style="display:flex;flex-direction:column;gap:10px;padding:28px">
             <span style="font-family:var(--font-sans);font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--ic-ink-50)">selbst einrichten</span>
-            <span style="font-family:var(--font-display);font-weight:700;font-size:28px;line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">markenblick studio</span>
+            <span style="font-family:var(--font-display);font-weight:400;font-size:28px;line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">markenblick studio</span>
             <span style="font-family:var(--font-sans);font-size:16px;font-weight:500;line-height:1.4;color:var(--ic-coffee)">Deine KI-Art-Direktion für Wort und Bild</span>
             <span style="font-family:var(--font-sans);font-size:14px;line-height:1.55;color:var(--ic-ink-70);text-wrap:pretty">Ein digitales Setup für Lifestyle-Marken, mit dem du deinen eigenen KI-Markenassistenten für konsistente Markensprache, visuelle Identität und Content Creation einrichtest.</span>
             <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:auto;padding-top:16px">
-              <span style="font-family:var(--font-display);font-weight:700;font-size:34px;line-height:1;color:var(--ic-off-black)">79 €</span>
+              <span style="font-family:var(--font-display);font-weight:400;font-size:34px;line-height:1;color:var(--ic-off-black)">79 €</span>
               <span style="font-family:var(--font-sans);font-size:15px;font-weight:500;text-transform:lowercase;color:var(--ic-off-black);border-bottom:1px solid var(--ic-ink-30);padding-bottom:2px">ansehen</span>
             </div>
           </div>
@@ -977,11 +980,11 @@ img { display: block; max-width: 100%; }
           <div style="position:relative;height:240px;overflow:hidden"><img class="ic-zoom" src="assets/markenblick-check-laptop.jpg" alt="Hände mit Silberring tippen auf einer Laptop-Tastatur" width="1200" height="1500" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block"></div>
           <div style="display:flex;flex-direction:column;gap:10px;padding:28px">
             <span style="font-family:var(--font-sans);font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--ic-ink-50)">von mir geprüft</span>
-            <span style="font-family:var(--font-display);font-weight:700;font-size:28px;line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">markenblick check</span>
+            <span style="font-family:var(--font-display);font-weight:400;font-size:28px;line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">markenblick check</span>
             <span style="font-family:var(--font-sans);font-size:16px;font-weight:500;line-height:1.4;color:var(--ic-coffee)">Deine Marke, mit meinem Blick von außen</span>
             <span style="font-family:var(--font-sans);font-size:14px;line-height:1.55;color:var(--ic-ink-70);text-wrap:pretty">Eine individuelle Markenanalyse für Lifestyle-Marken, die dir zeigt, wie stimmig dein aktueller Markenauftritt ist und wo Potenzial in deiner Positionierung, Bildsprache und Kommunikation liegt.</span>
             <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:auto;padding-top:16px">
-              <span style="font-family:var(--font-display);font-weight:700;font-size:34px;line-height:1;color:var(--ic-off-black)">290 €</span>
+              <span style="font-family:var(--font-display);font-weight:400;font-size:34px;line-height:1;color:var(--ic-off-black)">290 €</span>
               <span style="font-family:var(--font-sans);font-size:15px;font-weight:500;text-transform:lowercase;color:var(--ic-off-black);border-bottom:1px solid var(--ic-ink-30);padding-bottom:2px">ansehen</span>
             </div>
           </div>
@@ -990,11 +993,11 @@ img { display: block; max-width: 100%; }
           <div style="position:relative;height:240px;overflow:hidden"><img class="ic-zoom" src="assets/markenblick-session-sessel-karte.jpg" alt="Frau mit Laptop in einem Stahlrohrsessel" width="680" height="720" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block"></div>
           <div style="display:flex;flex-direction:column;gap:10px;padding:28px">
             <span style="font-family:var(--font-sans);font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--ic-ink-50)">live mit mir</span>
-            <span style="font-family:var(--font-display);font-weight:700;font-size:28px;line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">markenblick session</span>
+            <span style="font-family:var(--font-display);font-weight:400;font-size:28px;line-height:1.05;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">markenblick session</span>
             <span style="font-family:var(--font-sans);font-size:16px;font-weight:500;line-height:1.4;color:var(--ic-coffee)">Klarheit für deine Marke, gemeinsam im Gespräch</span>
             <span style="font-family:var(--font-sans);font-size:14px;line-height:1.55;color:var(--ic-ink-70);text-wrap:pretty">Du spürst, dass dein Markenauftritt noch nicht das vermittelt, was du eigentlich ausdrücken möchtest, kannst aber nicht genau benennen, woran es liegt?</span>
             <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:auto;padding-top:16px">
-              <span style="font-family:var(--font-display);font-weight:700;font-size:34px;line-height:1;color:var(--ic-off-black)">390 €</span>
+              <span style="font-family:var(--font-display);font-weight:400;font-size:34px;line-height:1;color:var(--ic-off-black)">390 €</span>
               <span style="font-family:var(--font-sans);font-size:15px;font-weight:500;text-transform:lowercase;color:var(--ic-off-black);border-bottom:1px solid var(--ic-ink-30);padding-bottom:2px">ansehen</span>
             </div>
           </div>
@@ -1004,29 +1007,29 @@ img { display: block; max-width: 100%; }
   </section></sc-if>
 
   <section style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,32px) 112px">
-    <div data-reveal="" style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:40px">
+    <div data-reveal="" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 32px;margin-bottom:40px">
       <span style="font-family:var(--font-sans);font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--ic-ink-50)"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">03</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">02</sc-if> · <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">einblicke</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">selected work</sc-if></span>
-      <a href="projekte.html" style="font-family:var(--font-sans);font-size:15px;font-weight:500;text-transform:lowercase;color:var(--ic-off-black);text-decoration:none;border-bottom:1px solid var(--ic-ink-30);padding-bottom:3px;white-space:nowrap" style-hover="opacity:0.7"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">alle projekte</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">all projects</sc-if></a>
+      <a href="projekte.html" style="font-family:var(--font-sans);font-size:12px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--ic-off-black);text-decoration:none;white-space:nowrap" style-hover="opacity:0.7"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">( alle projekte )</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">( all projects )</sc-if></a>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px">
       <a href="projekte.html#codello" data-reveal="" style="text-decoration:none;display:flex;flex-direction:column;gap:16px">
         <div class="ic-work-tile" style="aspect-ratio:4/3;border-radius:var(--radius-lg);border:1px solid var(--ic-ink-12);background:var(--ic-linen-soft);display:flex;align-items:center;justify-content:center;padding:48px 44px"><img class="ic-work" src="assets/build/img.2e419ae3ae.webp" alt="" aria-hidden="true" loading="lazy"><img class="ic-logo" src="assets/build/img.595729cae3.png" alt="codello" style="max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block"></div>
         <div style="display:flex;flex-direction:column;gap:6px">
-          <span style="font-family:var(--font-display);font-weight:700;font-size:22px;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">codello</span>
+          <span style="font-family:var(--font-display);font-weight:400;font-size:22px;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">codello</span>
           <span style="font-family:var(--font-sans);font-size:14px;color:var(--ic-ink-50);text-transform:lowercase"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">kampagnenkonzept</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">campaign concept</sc-if></span>
         </div>
       </a>
       <a href="projekte.html#favvity" data-reveal="0.08" style="text-decoration:none;display:flex;flex-direction:column;gap:16px">
         <div class="ic-work-tile" style="aspect-ratio:4/3;border-radius:var(--radius-lg);border:1px solid var(--ic-ink-12);background:var(--ic-linen-soft);display:flex;align-items:center;justify-content:center;padding:48px 44px"><img class="ic-work" src="assets/projekte/favvity-raum.webp" alt="" aria-hidden="true" loading="lazy"><img class="ic-logo" src="assets/build/img.547badfe71.png" alt="favvity" style="max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block"></div>
         <div style="display:flex;flex-direction:column;gap:6px">
-          <span style="font-family:var(--font-display);font-weight:700;font-size:22px;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">favvity</span>
+          <span style="font-family:var(--font-display);font-weight:400;font-size:22px;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">favvity</span>
           <span style="font-family:var(--font-sans);font-size:14px;color:var(--ic-ink-50);text-transform:lowercase"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">shooting &amp; social</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">shoot &amp; social</sc-if></span>
         </div>
       </a>
       <a href="projekte.html#jopiro" data-reveal="0.16" style="text-decoration:none;display:flex;flex-direction:column;gap:16px">
         <div class="ic-work-tile" style="aspect-ratio:4/3;border-radius:var(--radius-lg);border:1px solid var(--ic-ink-12);background:var(--ic-linen-soft);display:flex;align-items:center;justify-content:center;padding:48px 44px"><img class="ic-work" src="assets/build/img.c13ce842e1.webp" alt="" aria-hidden="true" loading="lazy"><img class="ic-logo" src="assets/build/img.15e2feeacd.png" alt="jopiro" style="max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block"></div>
         <div style="display:flex;flex-direction:column;gap:6px">
-          <span style="font-family:var(--font-display);font-weight:700;font-size:22px;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">jopiro</span>
+          <span style="font-family:var(--font-display);font-weight:400;font-size:22px;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">jopiro</span>
           <span style="font-family:var(--font-sans);font-size:14px;color:var(--ic-ink-50);text-transform:lowercase"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">b2b landingpage</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">b2b landing page</sc-if></span>
         </div>
       </a>
@@ -1039,11 +1042,11 @@ img { display: block; max-width: 100%; }
     </div>
     <div data-reveal="0.1" style="display:flex;flex-direction:column;gap:24px">
       <span style="font-family:var(--font-sans);font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--ic-ink-50)"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">04</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">03</sc-if> · <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">über mich</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">about</sc-if></span>
-      <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><h2 style="margin:0;font-family:var(--font-display);font-weight:700;font-size:clamp(29px,5vw,44px);line-height:1.1;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">hi, ich bin jenny</h2></sc-if>
-      <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><h2 style="margin:0;font-family:var(--font-display);font-weight:700;font-size:clamp(29px,5vw,44px);line-height:1.1;letter-spacing:-0.01em;text-transform:lowercase;color:var(--ic-off-black)">hi, i'm jenny</h2></sc-if>
+      <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><h2 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(36px,6vw,68px);line-height:1.02;letter-spacing:-0.02em;text-transform:lowercase;color:var(--ic-off-black)">hi, ich bin jenny</h2></sc-if>
+      <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><h2 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(36px,6vw,68px);line-height:1.02;letter-spacing:-0.02em;text-transform:lowercase;color:var(--ic-off-black)">hi, i'm jenny</h2></sc-if>
       <sc-if value="{{ de }}" hint-placeholder-val="{{ true }}"><p style="margin:0;font-family:var(--font-sans);font-size:18px;line-height:1.55;color:var(--ic-ink-70);max-width:520px;text-wrap:pretty">Marketing ist mein Beruf, Ästhetik meine Art zu denken. Seit über 10 Jahren arbeite ich für Lifestyle Brands: zuerst in einer PR-Agentur mit internationalen Beauty-Marken, seit 6 Jahren selbständig. interior coffee ist die Marke, unter der ich das tue, und der Ort, an dem ich zuerst an mir selbst ausprobiere, was ich für andere entwickle.</p></sc-if>
       <sc-if value="{{ en }}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-family:var(--font-sans);font-size:18px;line-height:1.55;color:var(--ic-ink-70);max-width:520px;text-wrap:pretty">Marketing is my job, aesthetics is how I think. I've worked for lifestyle brands for over 10 years: first at a PR agency with international beauty brands, self-employed for the last 6. interior coffee is the brand I do it under, and the place where I try out on myself first what I develop for others.</p></sc-if>
-      <a href="ueber-mich.html" style="align-self:flex-start;font-family:var(--font-sans);font-size:15px;font-weight:500;text-transform:lowercase;color:var(--ic-off-black);text-decoration:none;border-bottom:1px solid var(--ic-ink-30);padding-bottom:3px" style-hover="opacity:0.7"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">mehr über mich</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">more about me</sc-if></a>
+      <a href="ueber-mich.html" style="align-self:flex-start;font-family:var(--font-sans);font-size:12px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--ic-off-black);text-decoration:none" style-hover="opacity:0.7"><sc-if value="{{ de }}" hint-placeholder-val="{{ true }}">( mehr über mich )</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ false }}">( more about me )</sc-if></a>
     </div>
   </section>
 
