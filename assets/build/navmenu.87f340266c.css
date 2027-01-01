@@ -1,0 +1,19 @@
+/* Mobiles Menü für die gemeinsame Navigation (gleiches Muster wie markenblick.html) */
+.ic-sn-btn { display: none; }
+@media (max-width: 860px) {
+  .ic-sn > nav { flex-wrap: nowrap !important; padding-top: 14px !important; padding-bottom: 14px !important; }
+  .ic-sn-btn { display: inline-flex; align-items: center; gap: 10px; background: none; border: 0; padding: 8px 0; cursor: pointer; font: 500 13px/1 var(--font-sans, "DM Sans", sans-serif); letter-spacing: 0.06em; text-transform: lowercase; color: var(--ic-off-black, #1C1C1C); }
+  .ic-sn-btn .bars { position: relative; width: 22px; height: 12px; }
+  .ic-sn-btn .bars::before, .ic-sn-btn .bars::after { content: ""; position: absolute; left: 0; right: 0; height: 1.5px; background: currentColor; transition: transform .25s ease, top .25s ease; }
+  .ic-sn-btn .bars::before { top: 0; }
+  .ic-sn-btn .bars::after { top: 10px; }
+  .ic-sn.open .ic-sn-btn .bars::before { top: 5px; transform: rotate(45deg); }
+  .ic-sn.open .ic-sn-btn .bars::after { top: 5px; transform: rotate(-45deg); }
+  .ic-sn-links { display: none !important; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column !important; align-items: flex-start !important; gap: 0 !important; padding: 8px clamp(20px, 5vw, 32px) 28px; background: var(--ic-linen, #ECEBE3); border-bottom: 1px solid var(--ic-ink-12); }
+  .ic-sn.open .ic-sn-links { display: flex !important; }
+  .ic-sn-links a:not(.ic-head-cta) { display: block; font-size: 18px !important; width: 100%; padding: 14px 0 !important; border-bottom: 1px solid var(--ic-ink-12) !important; color: var(--ic-off-black, #1C1C1C) !important; }
+  .ic-sn-links a[data-on="true"] { text-decoration: underline !important; text-underline-offset: 6px; }
+  .ic-sn-links a.ic-head-cta, html.ic-cta .ic-sn-links a.ic-head-cta { display: inline-block; width: auto; margin: 22px 0 0 0; padding: 14px 22px; border: 0; background: var(--ic-off-black, #1C1C1C); color: var(--ic-linen, #ECEBE3) !important; font-size: 14px; max-width: none; opacity: 1; transform: none; pointer-events: auto; overflow: visible; white-space: nowrap; }
+  .ic-sn-lang { order: 10; border-left: 0 !important; padding-left: 0 !important; margin-top: 22px; }
+  .ic-sn-lang button { font-size: 14px !important; }
+}
